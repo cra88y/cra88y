@@ -1,18 +1,15 @@
 ### Software Engineer and musician.  
 I find joy in building elegant and tailored solutions for complex multi domain problems,
-to serve real people (or at the very least, me).  
+to serve real people.  
 
 ---
 
-### I am currently building:  
-- iOS Game Releasing on the App Store soon!
-  - Godot + C#  
-  - Server-authority for player progress / unlocks using REST + JSON payloads  
-  - P2P multi-authority multiplayer using websocket + Protobuf packets  
-  - Game client is closed source but my [production nakama server](https://github.com/cra88y/block-server) is open source
-  - Stay tuned for the public TestFlight in the next couple months :)
+### Play my game on iOS! Stack blocks until your tower collapses, climb on weekly leaderboards, collect pets and cosmetics, and challenge your friends to 1v1s today.
+https://block.crab.casa/play/
+Ask me how I got a Godot C# codebase on iOS to net10.0 10.0-recommended + PublishAot + TreatWarningsAsErrors + Nullable=enable with zero warnings.
+
 --- 
-### Current hobby dev interest:  
+### Open Source Ventures:  
 **Web Search**. Currently through SearXNG extensions to help us better explore the ever expanding yet consolidating web.
  - [4get-hijacked](https://github.com/cra88y/4get-hijacked)
    - Flexible, decoupled, and fast sidecar/wrapper container to run any 4get native search engines (30+!) in parallel, to fetch results for your Searxng instance.

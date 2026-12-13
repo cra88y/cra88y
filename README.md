@@ -6,7 +6,8 @@ to serve real people.
 
 ### Play my game on iOS! Stack blocks until your tower collapses, climb on weekly leaderboards, collect pets and cosmetics, and challenge your friends to 1v1s today.
 https://block.crab.casa/play/
-Ask me how I got a Godot C# codebase on iOS to net10.0 10.0-recommended + PublishAot + TreatWarningsAsErrors + Nullable=enable with zero warnings.
+
+Ask me how I got a Godot C# codebase on iOS to AnalysisLevel=10.0-recommended + PublishAot + TreatWarningsAsErrors + Nullable=enable with zero warnings.
 
 --- 
 ### Open Source Ventures:  
